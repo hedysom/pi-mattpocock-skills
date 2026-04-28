@@ -36,14 +36,6 @@ All upstream skills were ported and prefixed with `mattpocock-`:
 - `/skill:mattpocock-write-a-skill`
 - `/skill:mattpocock-zoom-out`
 
-## Syncing with upstream
-
-```bash
-git remote add upstream https://github.com/mattpocock/skills.git
-git fetch upstream
-git merge upstream/main
-```
-
 ## License
 
 MIT — see LICENSE.
